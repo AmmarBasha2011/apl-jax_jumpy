@@ -1,20 +1,20 @@
 {
-  "name": "jax_jumpy",
-  "package": "jax-jumpy",
-  "version": "1.0.0",
-  "title": "مكتبة jax_jumpy — مكتبة jumpy للغة APL للغة APL",
-  "description": "مكتبة jumpy للغة APL. كلمات عربية للغة APL تلف حزمة jumpy.",
-  "entry": "jax_jumpy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "jax-jumpy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "jax_jumpy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-jax_jumpy"
+ "name": "jax_jumpy",
+ "package": "jax-jumpy",
+ "version": "1.0.0",
+ "title": "مكتبة jax_jumpy للغة APL",
+ "description": "مكتبة jumpy للغة APL. كلمات عربية للغة APL تلف حزمة jumpy.",
+ "entry": "jax_jumpy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "jax-jumpy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "jax_jumpy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-jax_jumpy"
 }
